@@ -1,8 +1,8 @@
 # silk.2.6-GenLinkSA
 ## Related Publications
-Learning Expressive Linkage Rules from Sparse Data. Petar Petrovski and ChrisBizer. Under review at the Semantic Web Journal (SWJ), 2018.
+Learning Expressive Linkage Rules from Sparse Data. Petar Petrovski and Christian Bizer. Under review at the Semantic Web Journal (SWJ), 2018.
 ## Running Example
-We provide two running examples: phones and headphones. Running any of the two examples is a two step process.
+We provide three running examples: phones, headphones and tvs. Running any of the examples is a two step process.
 
 First prepare the matching project by copying one of the example projects found in silk.2.6-GenLinkSA/silk-learning/src/main/resources/to the silk working directory. In Linux/Mac systems the default working directory is installed on ~/.silk, and on Windows C:\Users\<Username>\.silk. For preparation of other silk projects please see the [Silk framework wiki](https://github.com/silk-framework/silk/tree/master/doc).
 
@@ -10,6 +10,8 @@ Next run silk.2.6-GenLinkSA/silk-workspace/src/main/scala/de/fuberlin/wiwiss/sil
 ### Phones matching task
 The silk project for the phones matching task can be found silk.2.6-GenLinkSA/silk-learning/src/main/resources/phones.
 ### Headphones matching task
-The silk project for the phones matching task can be found silk.2.6-GenLinkSA/silk-learning/src/main/resources/headphones.
+The silk project for the headphonesphones matching task can be found silk.2.6-GenLinkSA/silk-learning/src/main/resources/headphones.
+### TVs matching task
+The silk project for the tvs matching task can be found silk.2.6-GenLinkSA/silk-learning/src/main/resources/tvs.
 
 ## Common questions
